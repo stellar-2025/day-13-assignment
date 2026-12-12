@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Explorer | Day 13</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Product Explorer</h1>
+        <p>Explore products from our online catalogue</p>
+    </header>
+
+    <main class="container">
+
+        <section class="controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+                aria-label="Search products"
+            >
+
+            <select id="categoryFilter" aria-label="Filter by category">
+                <option value="all">All Categories</option>
+            </select>
+
+            <select id="sortSelect" aria-label="Sort products">
+                <option value="default">Default Order</option>
+                <option value="az">Name: A - Z</option>
+            </select>
+
+        </section>
+
+        <p id="resultCount" class="result-count"></p>
+
+        <p id="statusMessage" role="status" aria-live="polite">
+            Loading products...
+        </p>
+
+        <section id="productGrid" class="product-grid">
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Product Explorer</p>
+    </footer>
+
+</body>
+</html>
